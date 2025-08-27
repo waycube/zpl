@@ -1,0 +1,9 @@
+^XA
+^PW456
+^LL256
+^LH0,0
+^FO10,20^A0N,80,80^FDadd to shopping list^FS
+^FO10,120^BY3
+^BCN,120,Y,N,N
+^FDBBUDDY-AS^FS
+^XZ
